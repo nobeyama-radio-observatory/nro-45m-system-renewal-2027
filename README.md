@@ -50,6 +50,7 @@
 |---|---|
 | [docs/scope.md](docs/scope.md) | 検討の範囲：利用者の流れの5段と、いまの部品、担い手、期限 |
 | [docs/interview-questions.md](docs/interview-questions.md) | 範囲を確定するための、計算機グループへの聞き取りの問いの案 |
+| [interviews/](interviews/README.md) | 検討の範囲と進め方の聞き取りの記録 |
 | [decisions/](decisions/README.md) | この検討の中の判断記録 |
 | [non-public.md](non-public.md) | 引用した非公開の資料の一覧（資料名と置き場所の種類だけ） |
 
