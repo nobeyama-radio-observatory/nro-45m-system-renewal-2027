@@ -48,6 +48,7 @@
 
 | 場所 | 中身 |
 |---|---|
+| [docs/scope.md](docs/scope.md) | 検討の範囲：利用者の流れの5段と、いまの部品、担い手、期限 |
 | [decisions/](decisions/README.md) | この検討の中の判断記録 |
 | [non-public.md](non-public.md) | 引用した非公開の資料の一覧（資料名と置き場所の種類だけ） |
 
