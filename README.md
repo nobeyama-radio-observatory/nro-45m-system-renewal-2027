@@ -49,6 +49,7 @@
 | 場所 | 中身 |
 |---|---|
 | [docs/scope.md](docs/scope.md) | 検討の範囲：利用者の流れの5段と、いまの部品、担い手、期限 |
+| [docs/file-intake.md](docs/file-intake.md) | 論点：観測所へのファイルの受け取り（観測提案と観測指示書） |
 | [docs/interview-questions.md](docs/interview-questions.md) | 範囲を確定するための、計算機グループへの聞き取りの問いの案 |
 | [interviews/](interviews/README.md) | 検討の範囲と進め方の聞き取りの記録 |
 | [decisions/](decisions/README.md) | この検討の中の判断記録 |
