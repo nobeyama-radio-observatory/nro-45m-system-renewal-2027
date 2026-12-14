@@ -23,7 +23,7 @@
 | 置くもの | 置き場所 |
 |---|---|
 | 検討の経緯と判断（要求、比較、評価の軸、見送った案） | このリポジトリ |
-| 実装のコード | 製品リポジトリ（実装が始まったら作る） |
+| 実装のコード | 製品リポジトリ（段 1 と段 3 は [Lettuce](https://github.com/nobeyama-radio-observatory/Lettuce)。ほかは実装が始まったら作る） |
 | 部品のあいだの契約（観測指示書の形式、データの形式、API） | [nro45-interfaces](https://github.com/nobeyama-radio-observatory/nro45-interfaces) |
 | 更新後のシステムの台帳と運用 | 運用リポジトリ（[nro-45m-control](https://github.com/nobeyama-radio-observatory/nro-45m-control)、[nro-user-tools](https://github.com/nobeyama-radio-observatory/nro-user-tools)、[nro-data](https://github.com/nobeyama-radio-observatory/nro-data)） |
 
