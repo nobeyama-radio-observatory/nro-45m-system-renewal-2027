@@ -44,3 +44,5 @@
 ## 照合
 
 <!-- 後から追記してよい唯一の節。予測と結果を比べた記録 -->
+
+- **2026-12-14（中間）：** 第 1 段を公開し、nro-user-tools の台帳の `tool-obs-planning` の担い手を 0 から 1 にした（nro-user-tools の聞き取り2026-12-14 問1。台帳の直しは nro-user-tools#14）。予測「`repos` が `tool-obs-planning` と `tool-obs-script` の両方から Lettuce を指す」は、2026-12-11 の時点で当たっている。
